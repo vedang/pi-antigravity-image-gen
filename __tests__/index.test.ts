@@ -18,7 +18,7 @@ import {
   resolveSaveConfig,
   sanitizeModelNotes,
   saveGeneratedArtifacts,
-} from "../core";
+} from "../src/core";
 
 test("buildModelAttempts prioritizes current Google image models before antigravity fallback", () => {
   const attempts = buildModelAttempts();

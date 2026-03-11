@@ -1,8 +1,8 @@
 HOME := $(shell echo $$HOME)
 HERE := $(shell echo $$PWD)
 
-BIOME_SCOPE ?= index.ts core.ts __tests__ package.json tsconfig.json biome.json knip.json vitest.config.unit.ts vitest.config.integration.ts vitest.config.llm.ts
-JSCPD_SCOPE ?= index.ts core.ts __tests__
+BIOME_SCOPE ?= src/index.ts src/core.ts __tests__ package.json tsconfig.json biome.json knip.json vitest.config.unit.ts vitest.config.integration.ts vitest.config.llm.ts
+JSCPD_SCOPE ?= src/index.ts src/core.ts __tests__
 TEST_CONFIG_UNIT ?= vitest.config.unit.ts
 TEST_CONFIG_INTEGRATION ?= vitest.config.integration.ts
 TEST_CONFIG_LLM ?= vitest.config.llm.ts

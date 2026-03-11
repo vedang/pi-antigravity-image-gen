@@ -5,9 +5,9 @@
   "type": "module",
   "keywords": ["pi-package"],
   "pi": {
-    "extensions": ["./index.ts"]
+    "extensions": ["./src/index.ts"]
   },
-  "files": ["index.ts", "core.ts"],
+  "files": ["src/index.ts", "src/core.ts"],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "dev": "tsc --noEmit --watch --preserveWatchOutput",
