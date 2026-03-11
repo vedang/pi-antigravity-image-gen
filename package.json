@@ -1,0 +1,35 @@
+{
+  "name": "pi-antigravity-image-gen",
+  "version": "0.1.0",
+  "description": "Pi extension that generates images via Google Antigravity and Vertex AI.",
+  "type": "module",
+  "keywords": ["pi-package"],
+  "pi": {
+    "extensions": ["./index.ts"]
+  },
+  "files": ["index.ts", "core.ts"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsc --noEmit --watch --preserveWatchOutput",
+    "test": "vitest run --config vitest.config.unit.ts",
+    "test:watch": "vitest --config vitest.config.unit.ts",
+    "test:coverage": "vitest run --config vitest.config.unit.ts --coverage"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-ai": "*",
+    "@mariozechner/pi-coding-agent": "*",
+    "@sinclair/typebox": "*"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@mariozechner/pi-ai": "*",
+    "@mariozechner/pi-coding-agent": "*",
+    "@sinclair/typebox": "*",
+    "@types/node": "^22.13.10",
+    "@vitest/coverage-v8": "^3.2.4",
+    "jscpd": "^4.0.5",
+    "knip": "^5.46.2",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}
